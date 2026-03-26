@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["site_name", "maintenance_mode", "items_per_page"],
+  "properties": {
+    "site_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "maintenance_mode": {
+      "type": "boolean"
+    },
+    "items_per_page": {
+      "type": "integer",
+      "minimum": 1
+    }
+  },
+  "additionalProperties": false
+}
